@@ -34,7 +34,6 @@
 
 ## 다른 코드
 
-- [Kinescope](https://github.com/gnuinu/kinescope): 파일을 QR로 화면에 띄우고, 찍어서 원본으로 되살리는 오프라인 전송 도구
 - [stock-monitor](https://github.com/gnuinu/stock-monitor): 지표와 매매 신호, 모의투자를 담은 주식 모니터
 
 주로 TypeScript와 React, WebGL, Java와 Spring Boot를 씁니다.
