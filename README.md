@@ -1,4 +1,4 @@
-<a href="https://www.gnuinu.com/"><img src="logo.png" alt="gnuinu" width="340"></a>
+<a href="https://www.gnuinu.com/"><img src="logo.png" alt="gnuinu" width="480"></a>
 
 브라우저에서 바로 열리는 게임과 도구, 움직이는 배경화면을 만듭니다. 설치도 가입도 필요 없습니다. 모두 [gnuinu 홈](https://www.gnuinu.com/home/)에 모여 있습니다.
 
